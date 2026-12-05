@@ -1,6 +1,5 @@
 # Dark Companion
-
-**Live site: https://YOUR-USERNAME.github.io/dark-companion/**
+**Live site: https://capnfusion.github.io/dark-companion/**
 
 An interactive guide to the Netflix series *Dark*: who is who, what caused what, and what disappears at the end.
 
@@ -16,7 +15,7 @@ Open the site and use the **"I've watched up to"** choices (Season 1, Season 2, 
 
 To send someone a link that opens at the right place, add `#s1`, `#s2`, `#s3` or `#s4` to the end of the address. For example:
 
-`https://YOUR-USERNAME.github.io/dark-companion/#s1`
+`https://capnfusion.github.io/dark-companion/#s1`
 
 ## What each tab does
 
